@@ -1,0 +1,24 @@
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.btn-buy {
+  background-color: #ff7a00;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-buy:hover {
+  background-color: #e96f00;
+  color: #fff;
+}
+
