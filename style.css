@@ -10,15 +10,12 @@
   transform: translateY(-4px);
   box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
-.btn-buy {
-  background-color: #ff7a00;
-  color: #fff;
-  font-weight: 600;
-  border: none;
-}
 
-.btn-buy:hover {
-  background-color: #e96f00;
-  color: #fff;
+    
+body {
+  background-image: url("ChatGPT\ Image\ 8\ de\ fev.\ de\ 2026\,\ 21_10_24.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
